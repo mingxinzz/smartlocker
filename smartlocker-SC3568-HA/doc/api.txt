@@ -1,0 +1,176 @@
+账号名:hid_tsw94ku7azunnfx
+账号ID:019ea0162a9d7482984c184cc87a219e
+
+test001
+7rdYz8P!%$T7mhnu
+
+产品id:6a2b7144c00ccb6d4b5bad12
+设备id:6a2b7144c00ccb6d4b5bad12_Food_Locker
+
+一、获取token
+1.请求方法
+POST	https://iam.cn-south-1.myhuaweicloud.com/v3/auth/tokens
+
+请求体
+{
+ "auth": {
+  "identity": {
+   "methods": [
+    "password"
+   ],
+   "password": {
+    "user": {
+     "domain": {
+      "name": "hid_tsw94ku7azunnfx"
+     },
+     "name": "test001",
+     "password": "7rdYz8P!%$T7mhnu"
+    }
+   }
+  },
+  "scope": {
+   "domain": {
+    "id": "019ea0162a9d7482984c184cc87a219e"
+   }
+  }
+ }
+}
+
+响应头
+{
+ "Server": "CloudWAF",
+ "X-Request-Id": "0d843e8c0fa5980ef6f03f2f9e3472d9",
+ "X-Content-Type-Options": "nosniff",
+ "Connection": "keep-alive",
+ "X-Download-Options": "noopen",
+ "X-Subject-Token": "MIIOrQYJKoZIhvcNAQcCoIIOnjCCDpoCAQExDTALBglghkgBZQMEAgEwggy-BgkqhkiG9w0BBwGgggywBIIMrHsidG9rZW4iOnsiZXhwaXJlc19hdCI6IjIwMjYtMDctMDFUMDc6NDg6MjguMjI0MDAwWiIsInNpZ25hdHVyZSI6IkVBcGpiaTF6YjNWMGFDMHhBQUFBQUFBQUJSUm5zeW9mK1FrcUVTQ2h4RjhLQm1JV0JndVhGbzhEUjdVV0FETWliWTZlUFl1QVBZZlhLMjBUYjM1bzRESnQ4cGFPL0FXRE5IQnQzcW9QakdhbkpKVVZ2SzZTVVNRRkVGdjlIUjgxVTZvRFdOdXBFemFsTld5TWhSSE00ckNOMEVYanU1SnR2ZWU2akM1cW5VdFRLWWV3YkVBcFcyTWIvZGllZkp3R1krL1JKMjJ4Qys1dytEQVYzaVlBNEZSWkhFSlVweGNUcnhmZnJNMGxUV2pLK3RKc2hKN1hpZ1RURjBGeWc3ZWZBOVBqMGNESU9GMXpKTWsvM0ZsUTF0YUlWQ1dNKzVWMEZDTEZJd2NlNGJoTEM4VWRSWmtuMm5zejZJSngvclQvM2M2Mmtrc2ltN2Y3VDY4S1pxRDVwN2c5dlVCY1g2K2tUMnExVlZsc2Jqa1FPekxvIiwibWV0aG9kcyI6WyJwYXNzd29yZCJdLCJjYXRhbG9nIjpbXSwiZG9tYWluIjp7Im5hbWUiOiJoaWRfdHN3OTRrdTdhenVubmZ4IiwiaWQiOiIwMTllYTAxNjJhOWQ3NDgyOTg0YzE4NGNjODdhMjE5ZSJ9LCJyb2xlcyI6W3sibmFtZSI6InRlX2FkbWluIiwiaWQiOiIwIn0seyJuYW1lIjoic2VjdV9hZG1pbiIsImlkIjoiMCJ9LHsibmFtZSI6InRlX2FnZW5jeSIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2NzYnNfcmVwX2FjY2VsZXJhdGlvbiIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2Vjc19kaXNrQWNjIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfZHNzX21vbnRoIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfb2JzX2RlZXBfYXJjaGl2ZSIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2FfY24tc291dGgtNGMiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9kZWNfbW9udGhfdXNlciIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2Nicl9zZWxsb3V0IiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfZWNzX29sZF9yZW91cmNlIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfZXZzX1JveWFsdHkiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF93ZWxpbmticmlkZ2VfZW5kcG9pbnRfYnV5IiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfY2JyX2ZpbGUiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9ldnNfRVNpbmdsZV9jb3B5U1NEIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfZG1zLWthZmthMyIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX29ic19kZWNfbW9udGgiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9jc2JzX3Jlc3RvcmUiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9jYnJfdm13YXJlIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfaWRtZV9tYm1fZm91bmRhdGlvbiIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX211bHRpX2JpbmQiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9ldnNfc3NkX2VudHJ5IiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfc21uX2NhbGxub3RpZnkiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9hX2FwLXNvdXRoZWFzdC0zZCIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2NzYnNfcHJvZ3Jlc3NiYXIiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9jZXNfcmVzb3VyY2Vncm91cF90YWciLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9ldnNfcmV0eXBlIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfa29vbWFwIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfZG1zLWFtcXAtYmFzaWMiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9ldnNfcG9vbF9jYSIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2FfY24tc291dGh3ZXN0LTJiIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfaHdjcGgiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9lY3Nfb2ZmbGluZV9kaXNrXzQiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9zbW5fd2VsaW5rcmVkIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfaHZfdmVuZG9yIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfYV9jbi1ub3J0aC00ZSIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2FfY24tbm9ydGgtNGQiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9lY3NfaGVjc194IiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfY2JyX2ZpbGVzX2JhY2t1cCIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2Vjc19hYzciLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9lcHMiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9jc2JzX3Jlc3RvcmVfYWxsIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfYV9jbi1ub3J0aC00ZiIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX29wX2dhdGVkX3JvdW5kdGFibGUiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9ldnNfZXh0IiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfcGZzX2RlZXBfYXJjaGl2ZSIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2FfYXAtc291dGhlYXN0LTFlIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfYV9ydS1tb3Njb3ctMWIiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9hX2FwLXNvdXRoZWFzdC0xZCIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2FwcHN0YWdlIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfYV9hcC1zb3V0aGVhc3QtMWYiLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9zbW5fYXBwbGljYXRpb24iLCJpZCI6IjAifSx7Im5hbWUiOiJvcF9nYXRlZF9ldnNfY29sZCIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2Vjc19ncHVfZzVyIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfb3BfZ2F0ZWRfbWVzc2FnZW92ZXI1ZyIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2Vjc19yaSIsImlkIjoiMCJ9LHsibmFtZSI6Im9wX2dhdGVkX2FfcnUtbm9ydGh3ZXN0LTJjIiwiaWQiOiIwIn0seyJuYW1lIjoib3BfZ2F0ZWRfaWVmX3BsYXRpbnVtIiwiaWQiOiIwIn1dLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTMwVDA3OjQ4OjI4LjIyNDAwMFoiLCJ1c2VyIjp7ImRvbWFpbiI6eyJuYW1lIjoiaGlkX3Rzdzk0a3U3YXp1bm5meCIsImlkIjoiMDE5ZWEwMTYyYTlkNzQ4Mjk4NGMxODRjYzg3YTIxOWUifSwibmFtZSI6InRlc3QwMDEiLCJwYXNzd29yZF9leHBpcmVzX2F0IjoiIiwiaWQiOiIwMTlmMTc3ODIxODI3MjkzOTI0ZjhkZThlN2EyMjM3YSJ9fX0xggHBMIIBvQIBATCBlzCBiTELMAkGA1UEBhMCQ04xEjAQBgNVBAgMCUd1YW5nRG9uZzERMA8GA1UEBwwIU2hlblpoZW4xLjAsBgNVBAoMJUh1YXdlaSBTb2Z0d2FyZSBUZWNobm9sb2dpZXMgQ28uLCBMdGQxDjAMBgNVBAsMBUNsb3VkMRMwEQYDVQQDDApjYS5pYW0ucGtpAgkA3LMrXRBhahAwCwYJYIZIAWUDBAIBMA0GCSqGSIb3DQEBAQUABIIBAC-ACDJGqMiNn7am6KcYGfsnrjOrrIxNknjE91GbUfdxv7Wa3B263QM5FQppENxT+UruWQX4xx0zcGKepTnIYYNP7esBFz1Ifgh15oo5tvefWa6nyOEqiasyAMCO-7AJ959lZS6eUAToxPOwfqH9jOLE3yQnvd4gwQN54VFbBZqN+dKB6cewMwyn13T9Ig8XeNTWqLPOquMDYAWb88BeRfnfu1GF1LK8Jwkkm3Sz7bsOC+xKHuVyfmjv9HpsswXD1COdRd7BtGYQBsOrCm6mJPSMuXPW4yfXk8rzroiBu5pPSNADVZnpRg-ZkztrB702cPr6ZYbQkse8SpZIFAjffCU=",
+ "Date": "Tue, 30 Jun 2026 07:48:28 GMT",
+ "X-Frame-Options": "SAMEORIGIN",
+ "Strict-Transport-Security": "max-age=31536000; includeSubdomains;",
+ "Set-Cookie": "HWWAFSESID=a417a1035367715a4b4; path=/",
+ "X-XSS-Protection": "1; mode=block;",
+ "Content-Length": "4431",
+ "X-IAM-Trace-Id": "token_cn-south-1_null_0d843e8c0fa5980ef6f03f2f9e3472d9",
+ "Content-Type": "application/json; charset=UTF-8"
+}
+
+在请求成功后X-Subject-Token为所需要的token
+
+二、获取设备状态信息
+1.GET		https://05028f5103.st1.iotda-app.cn-south-1.myhuaweicloud.com:443/v5/iot/019ea770cb73724ca475d09c61443103/devices/6a2b7144c00ccb6d4b5bad12_Food_Locker/shadow
+2.请求头加上
+--------------------------------------
+X-Auth-Token  |   
+--------------------------------------
+请求体:空
+
+3.响应体:
+{
+    "device_id": "6a2b7144c00ccb6d4b5bad12_Food_Locker",
+    "shadow": [
+        {
+            "service_id": "SmartFoodLocker",
+            "desired": {
+                "properties": null,
+                "event_time": null
+            },
+            "reported": {
+                "properties": {
+                    "temperature": "27.1",
+                    "humidity": "57.0",
+                    "door_status": "closed",
+                    "compartment_id": "A01",
+                    "occupied": "0",
+                    "order_id": "",
+                    "order_status": "idle",
+                    "store_duration": "0m0s",
+                    "code": ""
+                },
+                "event_time": "20260703T054625Z"
+            },
+            "version": 21616
+        }
+    ]
+}
+
+三、下发命令
+关闭外卖柜门
+1. POST		https://05028f5103.st1.iotda-app.cn-south-1.myhuaweicloud.com:443/v5/iot/019ea770cb73724ca475d09c61443103/devices/6a2b7144c00ccb6d4b5bad12_Food_Locker/commands
+
+2. 请求头加上
+--------------------------------------
+X-Auth-Token  |   
+--------------------------------------
+
+请求体
+{
+ "service_id": "SmartFoodLocker",
+ "command_name": "force_lock",
+ "paras": {}
+}
+
+3. 响应体:
+{
+ "command_id": "bac37927-6621-454c-bf72-130f7ce351f9",
+ "response": {
+  "result_code": 0,
+  "response_name": "COMMAND_RESPONSE",
+  "paras": {
+   "result": "success"
+  }
+ }
+}
+
+开启外卖柜门
+1. POST		https://05028f5103.st1.iotda-app.cn-south-1.myhuaweicloud.com:443/v5/iot/019ea770cb73724ca475d09c61443103/devices/6a2b7144c00ccb6d4b5bad12_Food_Locker/commands
+
+2. 请求头加上
+--------------------------------------
+X-Auth-Token  |   
+--------------------------------------
+
+请求体
+{
+ "service_id": "SmartFoodLocker",
+ "command_name": "open_door",
+ "paras": {}
+}
+
+3.响应体
+{
+ "command_id": "e748d555-ad79-44f6-9f6a-0ea7663ca553",
+ "response": {
+  "result_code": 0,
+  "response_name": "COMMAND_RESPONSE",
+  "paras": {
+   "result": "success"
+  }
+ }
+}
+
+修改取餐码
+1. POST		https://05028f5103.st1.iotda-app.cn-south-1.myhuaweicloud.com:443/v5/iot/019ea770cb73724ca475d09c61443103/devices/6a2b7144c00ccb6d4b5bad12_Food_Locker/commands
+
+2. 请求头加上
+--------------------------------------
+X-Auth-Token  |   
+--------------------------------------
+
+请求体
+{
+ "service_id": "SmartFoodLocker",
+ "command_name": "set_code",
+ "paras": {"code":2310}
+}
+
+3.响应体
+{
+    "command_id": "72e9f890-8bf8-4685-ad72-045638da3e26",
+    "response": {
+        "result_code": 0,
+        "response_name": "COMMAND_RESPONSE",
+        "paras": {
+            "result": "success"
+        }
+    }
+}

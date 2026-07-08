@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "外卖取餐柜 - 柜机硬件端应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "智能外卖取餐柜 - 硬件触控屏应用"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "外卖取餐柜"
+    }
+  ]
+}
